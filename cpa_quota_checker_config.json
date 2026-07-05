@@ -1,0 +1,13 @@
+{
+  "folder": "D:\\Download\\account",
+  "proxy_address": "socks5://127.0.0.1:10808",
+  "timeout": 20.0,
+  "workers": 32,
+  "recursive": true,
+  "rename_invalid": true,
+  "rename_check_failed": false,
+  "write_refreshed_tokens": true,
+  "usage_url": "https://chatgpt.com/backend-api/wham/usage",
+  "token_url": "https://auth.openai.com/oauth/token",
+  "user_agent": "codex_cli_rs/0.76.0 (Debian 13.0.0; x86_64) WindowsTerminal"
+}
